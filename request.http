@@ -1,0 +1,25 @@
+### GET request to example server
+GET https://examples.http-client.intellij.net/get
+    ?generated-in=IntelliJ IDEA
+
+###
+
+POST http://localhost:8080/add
+Content-Type: application/x-www-form-urlencoded
+
+name=Mohammad&email=mohammad.faisal@gmail.com&password="Faisal@123"&registrationDate=29.01.24&active=true
+
+###
+
+GET http://localhost:8080/all
+
+###
+
+GET http://localhost:8080/jobs/alljobs
+
+###
+
+POST http://localhost:8080/jobs/jobadd
+Content-Type: application/x-www-form-urlencoded
+
+title=SoftwareEngineer&description=SkilledJavaAndSpringBoot&salary=50000&location=London&postedBy=Amazon
